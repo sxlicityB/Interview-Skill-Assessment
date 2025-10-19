@@ -1,0 +1,14 @@
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.GeneratedMSBuildEditorConfig.editorconfig
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.AssemblyInfoInputs.cache
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.AssemblyInfo.cs
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.csproj.CoreCompileInputs.cache
+D:\Temporary\SkillAssessment\SkillAssessment\bin\Debug\net8.0\SkillAssessment.exe
+D:\Temporary\SkillAssessment\SkillAssessment\bin\Debug\net8.0\SkillAssessment.deps.json
+D:\Temporary\SkillAssessment\SkillAssessment\bin\Debug\net8.0\SkillAssessment.runtimeconfig.json
+D:\Temporary\SkillAssessment\SkillAssessment\bin\Debug\net8.0\SkillAssessment.dll
+D:\Temporary\SkillAssessment\SkillAssessment\bin\Debug\net8.0\SkillAssessment.pdb
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.dll
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\refint\SkillAssessment.dll
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.pdb
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\SkillAssessment.genruntimeconfig.cache
+D:\Temporary\SkillAssessment\SkillAssessment\obj\Debug\net8.0\ref\SkillAssessment.dll
